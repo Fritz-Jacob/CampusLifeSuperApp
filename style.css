@@ -221,3 +221,101 @@ body {
     background-color: #1769aa;
     color: white;
 }
+
+
+/* Dining Today Section */
+.dining-today {
+    margin-bottom: 30px;
+}
+
+/* Dining Cards */
+.dining-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Dining Location Titles */
+.dining-card h3 {
+    color: #003b71;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Featured Meal Titles */
+.dining-card h4 {
+    color: #003b71;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Dining Information */
+.dining-card p {
+    color: #555555;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Dining Menu List */
+.dining-card ul {
+    color: #555555;
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+/* Dining Menu Items */
+.dining-card li {
+    margin-bottom: 8px;
+}
+
+
+/* Website Footer */
+.campus-footer {
+    background-color: #003b71;
+    color: white;
+    padding: 40px 0 15px;
+}
+
+/* Footer Headings */
+.campus-footer h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer Text */
+.campus-footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Footer Links */
+.campus-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.campus-footer a:hover {
+    color: #c4ddff;
+    text-decoration: underline;
+}
+
+/* Footer List */
+.campus-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.campus-footer li {
+    margin-bottom: 8px;
+}
+
+/* Bottom Footer Text */
+.footer-bottom {
+    text-align: center;
+    margin-bottom: 0;
+}
