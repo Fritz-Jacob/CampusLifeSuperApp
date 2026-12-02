@@ -319,3 +319,22 @@ body {
     text-align: center;
     margin-bottom: 0;
 }
+
+/* Shared Page Banner */
+.page-banner {
+    background: linear-gradient(135deg, #003b71, #1769aa);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    font-size: 18px;
+    margin-bottom: 0;
+}
