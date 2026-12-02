@@ -338,3 +338,22 @@ body {
     font-size: 18px;
     margin-bottom: 0;
 }
+
+/* Event Search and Filters */
+#eventSearch,
+#eventCategory {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+#eventSearch:focus,
+#eventCategory:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+}
+
+.form-label {
+    font-weight: bold;
+    color: #003b71;
+}
