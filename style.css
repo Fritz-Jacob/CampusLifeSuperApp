@@ -418,3 +418,110 @@ body {
     font-size: 18px;
     color: #666666;
 }
+
+/* Dining Location Cards */
+.dining-location-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dining-location-card h3 {
+    color: #003b71;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.dining-location-card h4 {
+    color: #003b71;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.dining-location-card p {
+    margin-bottom: 10px;
+}
+
+/* Daily Dining Menu Section */
+.dining-menu-section {
+    background-color: #f4f7fa;
+}
+
+/* Meal Filter */
+#mealFilter {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+#mealFilter:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+}
+
+/* Meal Cards */
+.meal-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.meal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.meal-card h3 {
+    color: #003b71;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.meal-card h4 {
+    color: #003b71;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.meal-time {
+    color: #666666;
+    font-size: 14px;
+}
+
+.meal-card ul {
+    padding-left: 20px;
+}
+
+.meal-card li {
+    margin-bottom: 8px;
+}
+
+/* Dietary Information Cards */
+.dietary-card {
+    background-color: #e6f0fa;
+    border-radius: 10px;
+    border-left: 4px solid #003b71;
+    padding: 20px;
+    height: 100%;
+}
+
+.dietary-card h3 {
+    color: #003b71;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.dietary-card p {
+    margin-bottom: 0;
+}
