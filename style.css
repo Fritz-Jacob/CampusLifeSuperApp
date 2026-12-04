@@ -357,3 +357,64 @@ body {
     font-weight: bold;
     color: #003b71;
 }
+
+/* Campus Events Page */
+.campus-event-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.campus-event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.campus-event-card h3 {
+    color: #003b71;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.campus-event-card p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.event-category {
+    display: inline-block;
+    background-color: #e6f0fa;
+    color: #003b71;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#eventSearch,
+#eventCategory {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+#eventSearch:focus,
+#eventCategory:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+}
+
+.form-label {
+    font-weight: bold;
+    color: #003b71;
+}
+
+#noEvents {
+    font-size: 18px;
+    color: #666666;
+}
