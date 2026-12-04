@@ -641,3 +641,160 @@ body {
         height: 300px;
     }
 }
+
+/* Resource Quick Links */
+.resource-quick-link {
+    display: block;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-top: 4px solid #003b71;
+    border-radius: 10px;
+    padding: 25px;
+    height: 100%;
+    text-decoration: none;
+    color: #333333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resource-quick-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    color: #333333;
+}
+
+.resource-quick-link h3 {
+    color: #003b71;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.resource-quick-link p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Resource Directory Section */
+.resource-directory-section {
+    background-color: #f4f7fa;
+}
+
+/* Resource Search and Filters */
+#resourceSearch,
+#resourceCategory {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+#resourceSearch:focus,
+#resourceCategory:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+}
+
+/* Resource Cards */
+.resource-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.resource-card h3 {
+    color: #003b71;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.resource-card h4 {
+    color: #003b71;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.resource-card p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.resource-card ul {
+    padding-left: 20px;
+}
+
+.resource-card li {
+    margin-bottom: 8px;
+}
+
+.resource-card .btn {
+    margin-top: auto;
+}
+
+/* Resource Category Labels */
+.resource-category {
+    display: inline-block;
+    background-color: #e6f0fa;
+    color: #003b71;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* No Resources Found */
+#noResources {
+    color: #666666;
+    font-size: 18px;
+}
+
+/* Frequently Asked Questions */
+#resourceFAQ .accordion-button {
+    color: #003b71;
+    font-weight: bold;
+    padding: 20px;
+}
+
+#resourceFAQ .accordion-button:not(.collapsed) {
+    background-color: #e6f0fa;
+    color: #003b71;
+}
+
+#resourceFAQ .accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+}
+
+#resourceFAQ .accordion-body {
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Additional Support Section */
+.resource-support-card {
+    background-color: #e6f0fa;
+    border-left: 5px solid #003b71;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.resource-support-card h2 {
+    color: #003b71;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.resource-support-card p {
+    margin-bottom: 20px;
+}

@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Resources | Illinois College</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark campus-navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <span class="campus-logo">IC</span>
+                Campus Life
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Events</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="dining.html">Dining</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="map.html">Map</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="resources.html" aria-current="page">Resources</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<!-- Resources Page Content -->
+<main>
+
+    <!-- Resources Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Student Resources</h1>
+            <p>Find helpful services, academic support, and tools for your college experience.</p>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="container my-5">
+
+        <h2 class="mb-2">Quick Links</h2>
+
+        <p class="text-muted">
+            Easily access important college websites and student tools.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-sm-6 col-lg-3">
+                <a href="https://www.ic.edu/"
+                    class="resource-quick-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <h3>College Website</h3>
+                    <p>Visit the official Illinois College website.</p>
+
+                </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <a href="https://moodle.ic.edu/"
+                    class="resource-quick-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <h3>Moodle</h3>
+                    <p>Access courses, assignments, and grades.</p>
+
+                </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <a href="https://outlook.office.com/"
+                    class="resource-quick-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <h3>Student Email</h3>
+                    <p>Access your college email account.</p>
+
+                </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <a href="map.html" class="resource-quick-link">
+
+                    <h3>Campus Map</h3>
+                    <p>Find important buildings and campus locations.</p>
+
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Student Resource Directory -->
+    <section class="resource-directory-section">
+        <div class="container py-5">
+
+            <h2 class="mb-2">Resource Directory</h2>
+
+            <p class="text-muted">
+                Explore common student support services and resources.
+            </p>
+
+            <!-- Resource Search and Filter -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-8">
+
+                    <label for="resourceSearch" class="form-label">
+                        Search Resources
+                    </label>
+
+                    <input type="search"
+                        class="form-control"
+                        id="resourceSearch"
+                        placeholder="Search for a student resource...">
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <label for="resourceCategory" class="form-label">
+                        Resource Category
+                    </label>
+
+                    <select class="form-select" id="resourceCategory">
+                        <option value="all">All Categories</option>
+                        <option value="academics">Academic Support</option>
+                        <option value="student">Student Services</option>
+                        <option value="wellness">Health and Wellness</option>
+                        <option value="technology">Technology</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Resource Cards -->
+            <div class="row g-4" id="resourceList">
+
+                <!-- Academic Advising -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="academics">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Academic Support</span>
+
+                        <h3>Academic Advising</h3>
+
+                        <p>
+                            Receive guidance with course selection,
+                            academic planning, and graduation requirements.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Course planning</li>
+                            <li>Major and minor guidance</li>
+                            <li>Graduation planning</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Library -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="academics">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Academic Support</span>
+
+                        <h3>Schewe Library</h3>
+
+                        <p>
+                            Access academic materials, research tools,
+                            and quiet study spaces.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Books and research materials</li>
+                            <li>Study spaces</li>
+                            <li>Research assistance</li>
+                        </ul>
+
+                        <a href="map.html" class="btn campus-btn">
+                            View Campus Map
+                        </a>
+
+                    </article>
+                </div>
+
+                <!-- Tutoring -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="academics">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Academic Support</span>
+
+                        <h3>Tutoring Services</h3>
+
+                        <p>
+                            Get additional academic assistance and
+                            develop effective study habits.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Subject tutoring</li>
+                            <li>Study strategies</li>
+                            <li>Academic assistance</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Career Services -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="student">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Student Services</span>
+
+                        <h3>Career Services</h3>
+
+                        <p>
+                            Prepare for internships, employment,
+                            and professional opportunities.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Resume assistance</li>
+                            <li>Interview preparation</li>
+                            <li>Career exploration</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Financial Aid -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="student">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Student Services</span>
+
+                        <h3>Financial Aid</h3>
+
+                        <p>
+                            Find assistance with college expenses,
+                            scholarships, and financial aid.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Scholarship information</li>
+                            <li>Financial aid applications</li>
+                            <li>Student loan guidance</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Residence Life -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="student">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Student Services</span>
+
+                        <h3>Residence Life</h3>
+
+                        <p>
+                            Find support for campus housing and
+                            residential student experiences.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Campus housing</li>
+                            <li>Roommate assistance</li>
+                            <li>Residential activities</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Health Services -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="wellness">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Health and Wellness</span>
+
+                        <h3>Health Services</h3>
+
+                        <p>
+                            Find information about student health
+                            and available wellness resources.
+                        </p>
+
+                        <h4>Resources</h4>
+
+                        <ul>
+                            <li>Student health information</li>
+                            <li>Wellness education</li>
+                            <li>Healthcare guidance</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Counseling Services -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="wellness">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Health and Wellness</span>
+
+                        <h3>Counseling Services</h3>
+
+                        <p>
+                            Explore resources that support mental
+                            health and personal well-being.
+                        </p>
+
+                        <h4>Resources</h4>
+
+                        <ul>
+                            <li>Mental health support</li>
+                            <li>Stress management</li>
+                            <li>Personal wellness</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+                <!-- Technology Support -->
+                <div class="col-md-6 col-lg-4 resource-item"
+                    data-category="technology">
+
+                    <article class="resource-card">
+
+                        <span class="resource-category">Technology</span>
+
+                        <h3>Information Technology</h3>
+
+                        <p>
+                            Find assistance with campus technology,
+                            software, and student accounts.
+                        </p>
+
+                        <h4>Services</h4>
+
+                        <ul>
+                            <li>Wi-Fi and network assistance</li>
+                            <li>Account troubleshooting</li>
+                            <li>Computer and software support</li>
+                        </ul>
+
+                    </article>
+                </div>
+
+            </div>
+
+            <!-- No Results Message -->
+            <p id="noResources" class="text-center mt-4 d-none" role="status">
+                No resources match your search.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="container my-5">
+
+        <h2 class="mb-4">Frequently Asked Questions</h2>
+
+        <div class="accordion" id="resourceFAQ">
+
+            <!-- Question 1 -->
+            <div class="accordion-item">
+
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqOne"
+                        aria-expanded="false"
+                        aria-controls="faqOne">
+
+                        Where can I find my assignments and grades?
+
+                    </button>
+                </h3>
+
+                <div id="faqOne"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#resourceFAQ">
+
+                    <div class="accordion-body">
+                        Students can access course materials,
+                        assignments, and posted grades through Moodle.
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqTwo"
+                        aria-expanded="false"
+                        aria-controls="faqTwo">
+
+                        How can I find a building on campus?
+
+                    </button>
+                </h3>
+
+                <div id="faqTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#resourceFAQ">
+
+                    <div class="accordion-body">
+                        Visit the <a href="map.html">Campus Map</a> page
+                        to explore campus and locate important buildings.
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqThree"
+                        aria-expanded="false"
+                        aria-controls="faqThree">
+
+                        Where can I find upcoming campus events?
+
+                    </button>
+                </h3>
+
+                <div id="faqThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#resourceFAQ">
+
+                    <div class="accordion-body">
+                        Visit the <a href="events.html">Events</a> page
+                        to browse campus activities and event categories.
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqFour"
+                        aria-expanded="false"
+                        aria-controls="faqFour">
+
+                        Where can I get additional student support?
+
+                    </button>
+                </h3>
+
+                <div id="faqFour"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#resourceFAQ">
+
+                    <div class="accordion-body">
+                        Visit the official Illinois College website
+                        for current student services, department
+                        contact information, and additional resources.
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Additional Support -->
+    <section class="container mb-5">
+
+        <div class="resource-support-card">
+
+            <h2>Need Additional Help?</h2>
+
+            <p>
+                Visit the official Illinois College website for current
+                department information, contact details, and student services.
+            </p>
+
+            <a href="https://www.ic.edu/"
+                class="btn campus-btn"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Visit Illinois College
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Website Footer -->
+<footer class="campus-footer">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <h4>IC Campus Life</h4>
+                <p>Your all-in-one resource for student life at Illinois College.</p>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="map.html">Campus Map</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Illinois College</h4>
+                <p>Jacksonville, Illinois</p>
+                <a href="https://www.ic.edu/">Official College Website</a>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="footer-bottom">
+            &copy; 2026 IC Campus Life | Student Web Development Project
+        </p>
+
+    </div>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
