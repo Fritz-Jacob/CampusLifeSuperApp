@@ -525,3 +525,119 @@ body {
 .dietary-card p {
     margin-bottom: 0;
 }
+
+/* Interactive Campus Map */
+.campus-map-container {
+    width: 100%;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.campus-map-container iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+/* Campus Building Directory */
+.campus-directory-section {
+    background-color: #f4f7fa;
+}
+
+/* Building Search and Filters */
+#buildingSearch,
+#buildingCategory {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+#buildingSearch:focus,
+#buildingCategory:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+}
+
+/* Campus Building Cards */
+.building-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.building-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.building-card h3 {
+    color: #003b71;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.building-card p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.building-card .btn {
+    margin-top: auto;
+}
+
+/* Building Category Labels */
+.building-category {
+    display: inline-block;
+    background-color: #e6f0fa;
+    color: #003b71;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* No Buildings Found */
+#noBuildings {
+    color: #666666;
+    font-size: 18px;
+}
+
+/* Campus Address */
+.campus-address-card {
+    background-color: #e6f0fa;
+    border-left: 5px solid #003b71;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.campus-address-card h2 {
+    color: #003b71;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.campus-address-card p {
+    margin-bottom: 5px;
+}
+
+.campus-address-card .btn {
+    margin-top: 15px;
+}
+
+/* Mobile Campus Map */
+@media (max-width: 768px) {
+    .campus-map-container iframe {
+        height: 300px;
+    }
+}
