@@ -87,3 +87,62 @@ function setupFilter(searchId, categoryId, itemSelector, noResultsId) {
     filterItems();
 
 }
+
+// Campus Weather API
+async function loadWeather() {
+
+    const weatherTemp = document.getElementById("weatherTemp");
+
+    // Only run on the Home page
+    if (!weatherTemp) {
+        return;
+    }
+
+    const apiUrl =
+        "https://api.open-meteo.com/v1/forecast" +
+        "?latitude=39.73" +
+        "&longitude=-90.25" +
+        "&current=temperature_2m,relative_humidity_2m,apparent_temperature,wind_speed_10m" +
+        "&temperature_unit=fahrenheit" +
+        "&wind_speed_unit=mph" +
+        "&timezone=America%2FChicago";
+
+    try {
+
+        // Request weather data from the API
+        const response = await fetch(apiUrl);
+
+        if (!response.ok) {
+            throw new Error("Unable to retrieve weather data");
+        }
+
+        // Convert the response into JavaScript data
+        const data = await response.json();
+
+        const weather = data.current;
+
+        // Display the weather information
+        weatherTemp.textContent =
+            Math.round(weather.temperature_2m) + "°F";
+
+        document.getElementById("weatherFeelsLike").textContent =
+            "Feels Like: " + Math.round(weather.apparent_temperature) + "°F";
+
+        document.getElementById("weatherWind").textContent =
+            "Wind Speed: " + weather.wind_speed_10m + " mph";
+
+        document.getElementById("weatherHumidity").textContent =
+            "Humidity: " + weather.relative_humidity_2m + "%";
+
+    } catch (error) {
+
+        weatherTemp.textContent = "Weather currently unavailable.";
+
+        console.error("Weather API Error:", error);
+
+    }
+
+}
+
+// Load weather when the page opens
+document.addEventListener("DOMContentLoaded", loadWeather);
